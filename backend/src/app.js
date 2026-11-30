@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import { livrosRoutes } from './routes/livros.routes.js';
+import { livrosRoutes } from './routes/livro.routes.js';
 
 export const app = express();
 
