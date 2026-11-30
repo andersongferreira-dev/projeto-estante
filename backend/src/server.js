@@ -5,7 +5,7 @@ const PORT = process.env.PORT;
 
 try {
   await sequelize.authenticate();
-  await sequelize.sync();
+  await sequelize.sync({  alter: true});
   console.log('Banco de dados conectado.');
   app.listen(PORT, () => console.log(`API rodando na porta ${PORT}`));
 } catch (erro) {
