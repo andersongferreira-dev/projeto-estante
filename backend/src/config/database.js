@@ -18,6 +18,6 @@ export const sequelize = new Sequelize(
     logging: false,
     dialectOptions: usarSsl
       ? { ssl: certificado ? { ca: certificado } : {} }
-      : {},
+      : { allowPublicKeyRetrieval: true },
   },
 );
